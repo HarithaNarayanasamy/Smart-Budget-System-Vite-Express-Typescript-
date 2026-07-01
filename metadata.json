@@ -1,0 +1,6 @@
+{
+  "name": "Smart Budget System",
+  "description": "A smart household budget management app with Indian Rupee formatting, automated daily limits, and Gemini AI-driven motivational insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
